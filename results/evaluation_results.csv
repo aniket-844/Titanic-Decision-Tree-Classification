@@ -1,0 +1,2 @@
+cleaned_observations,training_samples,testing_samples,baseline_majority_class,baseline_accuracy,decision_tree_max_depth,training_accuracy,decision_tree_accuracy,mse,precision_survived,recall_survived,f1_score_survived,true_negative,false_positive,false_negative,true_positive,most_important_feature,most_important_feature_importance,decision_tree_beats_baseline
+714,571,143,0,0.59440559,4,0.84763573,0.79720280,0.20279720,0.76363636,0.72413793,0.74336283,72,13,16,42,sex,0.54507548,True
