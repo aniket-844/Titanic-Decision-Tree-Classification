@@ -1,0 +1,62 @@
+{
+  "algorithm": "DecisionTreeClassifier",
+  "hyperparameters": {
+    "max_depth": 4,
+    "random_state": 42
+  },
+  "trained_at_utc": "2026-11-28T15:17:17+00:00",
+  "raw_observations": 891,
+  "cleaned_observations": 714,
+  "training_samples": 571,
+  "testing_samples": 143,
+  "training_accuracy": 0.8476357267950964,
+  "test_accuracy": 0.7972027972027972,
+  "baseline_accuracy": 0.5944055944055944,
+  "mse": 0.20279720279720279,
+  "precision_survived": 0.7636363636363637,
+  "recall_survived": 0.7241379310344828,
+  "f1_survived": 0.7433628318584071,
+  "confusion_matrix": {
+    "tn": 72,
+    "fp": 13,
+    "fn": 16,
+    "tp": 42
+  },
+  "feature_importances": {
+    "pclass": 0.23500297782532523,
+    "sex": 0.5450754843202874,
+    "age": 0.13756979821697685,
+    "fare": 0.08235173963741055
+  },
+  "class_balance_cleaned": {
+    "did_not_survive_0": 424,
+    "survived_1": 290
+  },
+  "classification_report": {
+    "did_not_survive": {
+      "precision": 0.8181818181818182,
+      "recall": 0.8470588235294118,
+      "f1-score": 0.8323699421965318,
+      "support": 85.0
+    },
+    "survived": {
+      "precision": 0.7636363636363637,
+      "recall": 0.7241379310344828,
+      "f1-score": 0.7433628318584071,
+      "support": 58.0
+    },
+    "accuracy": 0.7972027972027972,
+    "macro avg": {
+      "precision": 0.790909090909091,
+      "recall": 0.7855983772819473,
+      "f1-score": 0.7878663870274695,
+      "support": 143.0
+    },
+    "weighted avg": {
+      "precision": 0.796058486967578,
+      "recall": 0.7972027972027972,
+      "f1-score": 0.7962691561852645,
+      "support": 143.0
+    }
+  }
+}
